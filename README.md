@@ -11,14 +11,15 @@ painfully true.
 
 ## The entry
 
-> Your stars promise wealth next week: your wallet spends it all approving tokens it never buys.
+> Your stars promise wealth next week: your wallet says yes to 11 tokens, buys 0.
 
-16 words, 94 characters. The joke: the horoscope's promised "wealth" arrives
-and is immediately redefined — the wallet spends every bit of it on gas for
-token approvals, for tokens it never even buys. The approval is the mechanism
-every degen knows: you approve, you pay gas, you never transact. The payoff
-lands in the final clause, no arithmetic, no arbitrary number, no wordplay —
-just the promised fortune dissolving into approvals.
+15 words, 79 characters. The joke: the horoscope's promised "wealth" arrives
+and is immediately redefined — the wallet says yes to eleven tokens and buys
+none of them. The count is the mechanism: 11 approvals, 0 purchases, with the
+final word the number 0 itself — the punch lands on the digit, not on a verb.
+"says yes to" needs no crypto knowledge (any reader gets it: the wallet agreed
+to eleven things and bought zero), and nothing telegraphs the twist — the wallet
+sounds busy and rich right up until the last word.
 
 ## Run
 
